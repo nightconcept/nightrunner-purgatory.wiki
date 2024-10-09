@@ -22,6 +22,7 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 ```
 scoop install main/poetry
 scoop install main/git
+scoop install main/poetry
 scoop install extras/github
 ```
 4. Log into GitHub. (Register if you do not have an account)
