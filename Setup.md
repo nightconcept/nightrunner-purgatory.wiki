@@ -6,7 +6,7 @@ For this project, here's a list of tools that you should use:
 - ~[pipx](https://github.com/pypa/pipx) as command-line installer to install Poetry~
 - [Poetry](https://python-poetry.org/) as a dependency manager used for this project
 - [Git](https://git-scm.com/) as the change management software
-- [GitHub Desktop](https://github.com/apps/desktop) for easier commits/interfacing with GitHub
+- [GitHub Desktop](https://github.com/apps/desktop) _Recommended_ for easier commits/interfacing with GitHub. You can use any Git GUI (or not) such as [GitExtensions](https://gitextensions.github.io/). I personally use both.
 
 _Note: Besides Visual Studio Code or Pycharm, you should not install these manually and follow the instructions below._
 
